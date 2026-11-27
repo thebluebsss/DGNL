@@ -1,0 +1,6 @@
+{
+  "name": "Tri Thức ĐGNL",
+  "description": "Cổng tra cứu kiến thức ôn thi Đánh giá Năng lực (HSA & V-ACT) đầy đủ, chuẩn xác theo chuyên đề kèm công thức trọng tâm và bài tập ví dụ có lời giải chi tiết.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
